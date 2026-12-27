@@ -1,0 +1,19 @@
+[project]
+name = "gta5-precision-replayer"
+version = "0.1.0"
+description = "Gravador e reprodutor externo de alta precisao para GTA V usando Raw Input, QPC SendInput, DXGI/MSS e sincronizacao visual."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==2.5.5",
+    "pillow==13.0.0",
+    "mss==10.2.0",
+    "dxcam==0.3.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
